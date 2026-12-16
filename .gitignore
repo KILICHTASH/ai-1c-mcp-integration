@@ -1,0 +1,12 @@
+.env
+*.key
+*secret*
+cline_mcp_settings.json
+rsv-data.json
+*.jsonl
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+*.log
