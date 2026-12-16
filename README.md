@@ -31,6 +31,7 @@
 - [Пример настроек Cline](src/cline_mcp_settings_example.json)
 - [Инструкция запуска](docs/how_to_run.md)
 - [Зависимости Python](src/requirements.txt)
+- [Лог ответа Cline](docs/cline_response.txt)
 
 ## Безопасность
 
