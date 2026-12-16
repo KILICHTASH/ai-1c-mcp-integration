@@ -26,7 +26,7 @@
 
 - [Отчёт (DOCX)](report_ai_1c_mcp.docx)
 - [Схема пути](roadmap.txt)
-- [Пример кода MCP-сервера](example_mcp_server.py)
+- [Пример кода MCP-сервера](example_mcp_server.py) — учебный пример, не используется в интеграции с 1С
 
 ## Безопасность
 
