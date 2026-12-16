@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rsv-data": {
+      "type": "streamableHttp",
+      "url": "http://localhost/InfoBase1/hs/rsvdata/mcp",
+      "headers": {
+        "Authorization": "Basic <ВАШ_BASE64_ЛОГИН_ПАРОЛЬ>"
+      }
+    }
+  }
+}
