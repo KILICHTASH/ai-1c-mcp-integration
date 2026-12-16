@@ -28,6 +28,7 @@
 - [Схема пути](docs/roadmap.txt)
 - [Пример MCP-сервера на FastMCP](src/example_mcp_server.py) — учебный пример, не используется в интеграции с 1С
 - [Пример настроек Cline](src/cline_mcp_settings_example.json)
+- [Отчёт (PDF)](docs/report_ai_1c_mcp.pdf)
 
 ## Безопасность
 
