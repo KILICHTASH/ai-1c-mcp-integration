@@ -50,8 +50,8 @@
 
 ## Источник API-ключа
 
-Для работы Cline использовался API-ключ OpenRouter (бесплатная модель `openrouter/free`).
-Ключ создан в личном кабинете OpenRouter (раздел Keys) и вставлен в настройки Cline.
+Для работы Cline использовался API-ключ [OpenRouter](https://openrouter.ai) (бесплатная модель `openrouter/free`).
+Ключ создан в личном кабинете OpenRouter — [раздел Keys](https://openrouter.ai/keys) — и вставлен в настройки Cline.
 Секретные данные в репозиторий не переносились.
 
 ## Как было выполнено подключение
