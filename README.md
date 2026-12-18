@@ -35,7 +35,6 @@
 ## Файлы
 
 - [Отчёт (PDF)](docs/report_ai_1c_mcp.pdf)
-- [Отчёт (DOCX)](docs/report_ai_1c_mcp.docx)
 - [Схема пути](docs/roadmap.txt)
 - [Инструкция запуска](docs/how_to_run.md)
 - [Лог ответа Cline](docs/cline_response.txt)
