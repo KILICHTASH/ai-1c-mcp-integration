@@ -72,6 +72,9 @@
 ### Схема работы
 ![Схема](images/scheme.png)
 
+### Расширение RSVData в 1С
+![Расширение](images/extension_1c.png)
+
 ## Запуск примера MCP-сервера
 
 ```bash
