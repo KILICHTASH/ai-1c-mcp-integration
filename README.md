@@ -42,6 +42,7 @@
 - [Пример MCP-сервера на FastMCP](src/example_mcp_server.py) — учебный пример, не используется в интеграции с 1С
 - [Пример настроек Cline](src/cline_mcp_settings_example.json)
 - [Зависимости Python](src/requirements.txt)
+- [Архитектура подключения](docs/architecture.md)
 
 ## Безопасность
 
