@@ -69,7 +69,7 @@
 ![Cline](images/cline_connected.png)
 
 ### Справочник «Производитель» (18 записей)
-![Производители](images/producers.png)
+![Производители](images/new_producers.png)
 
 ### Публикация базы на IIS
 ![IIS](images/iis_published.png)
